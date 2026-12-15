@@ -1,0 +1,11 @@
+/* Layout.module.css — page frame for inner pages. */
+
+.shell {
+  min-height: 100vh; /* the dark background always fills the screen */
+}
+
+.container {
+  max-width: 1300px;      /* stops lines getting too wide on huge monitors */
+  margin: 0 auto;         /* centers the container */
+  padding: var(--gutter); /* breathing room on all sides */
+}

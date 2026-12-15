@@ -1,0 +1,135 @@
+/* PokemonCard.module.css — a card frame with a darker/lighter inner border.
+
+   Two local variables drive every color on the card:
+     --paper = the card color   (set by pokemon.color, default white)
+     --ink   = text and borders (auto dark or light, default near-black)
+   The component sets --card-color / --card-text inline when a color is chosen. */
+
+.card {
+  --paper: var(--card-color, var(--fg));
+  --ink: var(--card-text, var(--bg));
+
+  width: 360px;
+  max-width: 100%;
+  padding: 10px;                 /* the colored "frame" of the card */
+  background: var(--paper);
+  color: var(--ink);
+  box-shadow: 12px 12px 0 var(--shadow);
+}
+
+.inner {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 12px;
+  border: 2px solid var(--ink);
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 10px;
+}
+
+.stage {
+  margin: 0;
+  font-size: 11px;
+  font-weight: 900;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.name {
+  margin: 0;
+  font-size: 26px;
+  font-weight: 900;
+  letter-spacing: -0.03em;
+  line-height: 28px;
+  text-transform: uppercase;
+}
+
+.hp {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 900;
+  white-space: nowrap;
+}
+
+/* Recolors the ImageSlot placeholder: a translucent darkening of the card
+   color, so it suits any card color. */
+.art {
+  border: 3px solid var(--ink);
+  --slot-bg: rgba(0, 0, 0, 0.15);
+  --slot-fg: var(--ink);
+}
+
+/* Strip with the species line: colors are swapped (ink background, paper text). */
+.strip {
+  margin: 0;
+  padding: 5px 10px;
+  background: var(--ink);
+  color: var(--paper);
+  font-size: 11px;
+  font-weight: 700;
+  line-height: 14px;
+  text-align: center;
+}
+
+.moves {
+  display: grid;
+  gap: 8px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.move {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding-top: 8px;
+  border-top: 1px solid var(--ink);
+}
+
+.dot {
+  flex: none;
+  width: 22px;
+  height: 22px;
+  border: 2px solid var(--ink);
+  border-radius: 50%;
+}
+
+.moveName {
+  flex: 1;
+  font-size: 16px;
+  font-weight: 900;
+  letter-spacing: -0.02em;
+  line-height: 20px;
+  text-transform: uppercase;
+}
+
+.damage {
+  font-size: 16px;
+  font-weight: 900;
+}
+
+.blurb {
+  margin: 0;
+  padding: 8px 10px;
+  border: 1px solid var(--ink);
+  font-size: 13px;
+  font-style: italic;
+  line-height: 18px;
+}
+
+.footer {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  padding-top: 8px;
+  border-top: 2px solid var(--ink);
+  font-size: 11px;
+  font-weight: 700;
+  line-height: 14px;
+}

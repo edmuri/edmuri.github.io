@@ -1,0 +1,29 @@
+/* PageHeading.module.css */
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 16px;
+  margin-bottom: clamp(12px, 4vw, 20px);
+}
+
+/* Title scales from 36px (phone) to 72px (large desktop). */
+.title {
+  margin: 0;
+  font-size: clamp(20px, 5vw, 45px);
+  font-weight: 900;
+  letter-spacing: -0.045em;
+  line-height: 0.9;
+  text-transform: uppercase;
+}
+
+.label {
+  margin: 0;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  line-height: 16px;
+  color: var(--muted);
+}

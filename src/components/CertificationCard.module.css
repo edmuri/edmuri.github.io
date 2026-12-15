@@ -1,0 +1,23 @@
+/* CertificationCard.module.css — same hard border + offset shadow as the
+   rest of the site, but no hover state because it is not interactive. */
+
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 15px;
+  border: 2px solid var(--fg);
+  box-shadow: 5px 5px 0 var(--shadow);
+}
+
+.name {
+  font-size: 15px;
+  font-weight: 900;
+  line-height: 24px;
+  text-transform: uppercase;
+}
+
+.meta {
+  line-height: 21px;
+  color: var(--muted);
+}

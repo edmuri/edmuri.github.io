@@ -1,0 +1,67 @@
+/* ProjectCard.module.css */
+
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 15px;
+  border: 2px solid var(--fg);
+  box-shadow: 5px 5px 0 var(--shadow);
+}
+
+.top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.name {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 900;
+  letter-spacing: -0.03em;
+  line-height: 27px;
+  text-transform: uppercase;
+}
+
+/* Inverted "chip" showing the subject (security, gaming...). */
+.subject {
+  flex: none;
+  padding: 4px 10px;
+  background: var(--fg);
+  color: var(--bg);
+  font-size: 12px;
+  font-weight: 900;
+  letter-spacing: 0.12em;
+  line-height: 16px;
+  text-transform: uppercase;
+}
+
+.description {
+  margin: 0;
+  line-height: 24px;
+  color: var(--body-text);
+}
+
+/* margin-top:auto pins the links to the card bottom so rows line up
+   even when descriptions have different lengths. */
+.links {
+  display: flex;
+  gap: 12px;
+  margin-top: auto;
+  padding-top: 6px;
+}
+
+.links a {
+  border: 2px solid var(--fg);
+  padding: 8px 14px;
+  font-weight: 700;
+  font-size: 14px;
+  line-height: 17px;
+}
+
+.links a:hover {
+  background: var(--fg);
+  color: var(--bg);
+}

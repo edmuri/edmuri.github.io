@@ -1,0 +1,52 @@
+/* PokemonDialog.module.css */
+
+/* Strip the browser's default dialog look; make it a full-screen scroll area
+   that centers the card. display:flex only applies while [open]. */
+.dialog {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  max-height: none;
+  margin: 0;
+  padding: 24px;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  overflow: auto;
+}
+
+.dialog[open] {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* The dimmed layer behind the card. */
+.dialog::backdrop {
+  background: rgba(10, 10, 10, 0.88);
+}
+
+/* position:relative so the X can sit on the card's corner. */
+.wrap {
+  position: relative;
+}
+
+.close {
+  position: absolute;
+  top: -14px;
+  right: -14px;
+  z-index: 1;
+  width: 44px;
+  height: 44px;
+  border: 2px solid var(--fg);
+  background: var(--bg);
+  font-size: 20px;
+  font-weight: 900;
+}
+
+.close:hover {
+  background: var(--fg);
+  color: var(--bg);
+}

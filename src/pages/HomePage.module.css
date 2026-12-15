@@ -1,0 +1,136 @@
+/* HomePage.module.css */
+
+/* Full-viewport screen, content centered both ways. */
+.screen {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* flex-wrap lets the nav buttons drop BELOW the intro on narrow screens. */
+.inner {
+  width: 100%;
+  max-width: 1400px;
+  padding: var(--gutter);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 48px;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.intro {
+  flex: 1 1 520px;
+  min-width: 0;
+}
+
+.eyebrow {
+  margin: 0 0 10px;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+/* Name scales from 52px (phone) to 132px (large desktop). */
+.name {
+  margin: 0;
+  font-size: clamp(52px, 9vw, 132px);
+  font-weight: 900;
+  letter-spacing: -0.045em;
+  line-height: 0.9;
+  text-transform: uppercase;
+}
+
+/* Outline text: transparent fill with a 2px stroke. */
+.role {
+  margin: 24px 0 0;
+  font-size: clamp(24px, 3.6vw, 52px);
+  font-weight: 900;
+  letter-spacing: -0.02em;
+  text-transform: uppercase;
+  color: transparent;
+  -webkit-text-stroke: 2px var(--fg);
+}
+
+.location {
+  margin: 10px 0 0;
+  font-size: 18px;
+  font-weight: 500;
+  color: var(--muted);
+}
+
+.welcome {
+  margin: 15px 0;
+  max-width: 620px;
+  font-size: clamp(18px, 1.8vw, 24px);
+  line-height: 1.5;
+}
+
+/* Blinking block cursor. steps(1) makes it snap on/off, like a terminal. */
+.cursor {
+  display: inline-block;
+  width: 12px;
+  height: 24px;
+  margin-left: 6px;
+  vertical-align: middle;
+  background: var(--fg);
+  animation: blink 1s steps(1) infinite;
+}
+
+@keyframes blink {
+  50% {
+    opacity: 0;
+  }
+}
+
+.contacts {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+/* ---------- Right column ---------- */
+
+.nav {
+  flex: 0 1 320px;
+  min-width: 260px;
+  width: 100%;
+}
+
+/* Each button has a hard offset shadow. On hover it inverts and "presses in"
+   by moving 6px down-right, exactly onto where its shadow was. */
+.button {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  height: 76px;
+  margin-bottom: 16px;
+  padding: 0 24px;
+  border: 2px solid var(--fg);
+  box-shadow: 6px 6px 0 var(--shadow);
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.button:hover {
+  background: var(--fg);
+  color: var(--bg);
+  box-shadow: 0 0 0 var(--shadow);
+  transform: translate(6px, 6px);
+}
+
+.number {
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.button:hover .number {
+  color: var(--bg);
+}

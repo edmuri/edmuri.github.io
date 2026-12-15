@@ -1,0 +1,15 @@
+/* SectionLabel.module.css */
+
+.label {
+  margin: 0 0 20px;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  line-height: 16px;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.spaced {
+  margin-top: 48px;
+}

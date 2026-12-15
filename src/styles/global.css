@@ -1,0 +1,63 @@
+/* ==========================================================================
+   global.css — design tokens + resets. Loaded once in src/main.tsx.
+   Every component stylesheet reads these CSS variables, so changing a color
+   here changes the whole site.
+   ========================================================================== */
+
+:root {
+  /* Greyscale palette (the whole site is black / grey / white) */
+  --bg: #141414;        /* page background */
+  --panel: #1c1c1c;     /* background of an opened accordion */
+  --fg: #f2f2f2;        /* main text and borders */
+  --muted: #9a9a9a;     /* secondary text (dates, companies, labels) */
+  --body-text: #d8d8d8; /* long-form paragraphs, slightly softer than --fg */
+  --shadow: #555;       /* the hard offset shadow under cards/buttons */
+  --tag-border: #888;   /* outline of tech-stack tags */
+
+  /* One typeface. Fallbacks are used until Archivo loads. */
+  --font: "Archivo", Arial, sans-serif;
+
+  /* Page gutter: 5% of the viewport width, clamped between 24px and 72px */
+  --gutter: clamp(24px, 3.5vw, 72px);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--fg);
+  font-family: var(--font);
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* Buttons inherit the site font and colors instead of browser defaults. */
+button {
+  font: inherit;
+  color: inherit;
+  background: transparent;
+  cursor: pointer;
+}
+
+/* Visible keyboard focus everywhere (accessibility). */
+:focus-visible {
+  outline: 3px solid var(--fg);
+  outline-offset: 3px;
+}
+
+/* Respect users who ask their OS for less motion. */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+    animation: none !important;
+  }
+}

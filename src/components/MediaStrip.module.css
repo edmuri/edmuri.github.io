@@ -1,0 +1,45 @@
+/* MediaStrip.module.css */
+
+/* align-items / align-content: start stops grid rows from stretching items,
+   which is what made posters tall and pushed titles down. */
+.strip {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(90px, 1fr));
+  align-items: start;
+  align-content: start;
+  gap: 30px;
+  list-style: none;
+  margin: 0px;
+  padding: 0px;
+}
+
+.item {
+  min-width: 0;
+}
+
+/* height:auto lets the aspect-ratio set from MediaStrip.tsx
+   (1 for albums, 2 / 3 for posters) decide the height.
+   ".item .image" is more specific than ImageSlot's own rule, so this wins. */
+.item .image {
+  height: auto;
+  border: 2px solid var(--fg);
+}
+
+/* Single-line titles with an ellipsis if they don't fit. */
+.title {
+  margin: 2px 0 3px;
+  overflow: hidden;
+  font-size: 13px;
+  font-weight: 900;
+  line-height: 16px;
+  text-overflow: ellipsis;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.subtitle {
+  margin: 0;
+  font-size: 10px;
+  line-height: 0px;
+  color: var(--muted);
+}

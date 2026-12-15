@@ -1,0 +1,9 @@
+/* ProjectsPage.module.css */
+
+/* auto-fill grid: as many 340px+ columns as fit, cards share leftover space.
+   min(340px, 100%) prevents overflow on phones narrower than 340px. */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(340px, 100%), 1fr));
+  gap: 30px;
+}

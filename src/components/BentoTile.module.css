@@ -1,0 +1,34 @@
+/* BentoTile.module.css */
+
+.tile {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  min-width: 0; /* lets the tile shrink inside a grid cell instead of overflowing */
+  padding: 15px;
+  border: 2px solid var(--fg);
+  box-shadow: 6px 6px 0 var(--shadow);
+}
+
+/* White tile. --muted is overridden so grey text stays readable on white. */
+.inverted {
+  background: var(--fg);
+  color: var(--bg);
+  --muted: #555;
+}
+
+.flush {
+  padding: 0;
+  gap: 0;
+}
+
+.title {
+  flex: none;
+  margin: 0;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  line-height: 16px;
+  text-transform: uppercase;
+  color: var(--muted);
+}

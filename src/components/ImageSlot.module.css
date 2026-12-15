@@ -1,0 +1,28 @@
+/* ImageSlot.module.css */
+
+/* --slot-bg / --slot-fg can be overridden by a parent to recolor the
+   placeholder (the Pokémon card does this to suit its white frame). */
+.slot {
+  position: relative; /* anchor for the absolutely positioned <img> */
+  flex: 1 1 auto;     /* inside a flex column (the photo tile) it fills the space */
+  width: 100%;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--slot-bg, #1f1f1f);
+  color: var(--slot-fg, #777);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+/* The image is laid over the box (absolute + inset 0) so its own pixel size
+   never changes the box's shape. object-fit: cover crops instead of stretching. */
+.img {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}

@@ -1,0 +1,33 @@
+/* ContactLink.module.css */
+
+.link {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  font-size: 17px;
+  font-weight: 500;
+}
+
+/* Square outlined badge that inverts on hover. */
+.badge {
+  flex: none;
+  width: 40px;
+  height: 40px;
+  border: 2px solid currentColor;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  font-weight: 900;
+}
+
+.link:hover .badge {
+  background: var(--fg);
+  color: var(--bg);
+}
+
+/* min-width:0 + overflow-wrap lets long emails wrap instead of overflowing. */
+.label {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
