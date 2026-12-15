@@ -70,7 +70,7 @@ export default function BeyondPage() {
             target="_blank"
             rel="noopener noreferrer"
           >
-            Open in Spotify ↗
+            Open in Spotify
           </a>
         </BentoTile>
 

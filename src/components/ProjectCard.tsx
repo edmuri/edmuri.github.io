@@ -23,12 +23,12 @@ export default function ProjectCard({ project }: ProjectCardProps) {
 
       <div className={styles.links}>
         <a href={project.githubUrl} target="_blank" rel="noopener noreferrer">
-          GitHub ↗
+          GitHub
         </a>
         {/* The Live button only renders when the project has a live URL. */}
         {project.liveUrl && (
           <a href={project.liveUrl} target="_blank" rel="noopener noreferrer">
-            Live ↗
+            Live
           </a>
         )}
       </div>

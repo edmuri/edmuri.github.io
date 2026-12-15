@@ -17,7 +17,7 @@ export const profile: Profile = {
     },
     {
       badge: "in",
-      label: "linkedin/eduardomurillo1",
+      label: "linkedin/eduardo-murillo1",
       href: "https://www.linkedin.com/in/eduardo-murillo1/",
       
     },
